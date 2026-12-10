@@ -142,7 +142,7 @@
 @media (min-width:1024px) {
     .contact {
         animation: contact 1.5s cubic-bezier(.48, .34, 0, 1.01);
-        transition: all 0.5s cubic-bezier(.48, .34, 0, 1.01);
+        transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 0.5s; transition-timing-function: cubic-bezier(.48, .34, 0, 1.01);
     }
 
     .section-header {

@@ -92,8 +92,11 @@ const JS = {
   project: ["https://www.youtube.com/iframe_api", "animations/loader.js", "components/project-layout.js", "components/loadComponents.js", "animations/reveal.js", "main.js|defer", "media.js|defer"],
 };
 
-function head(kind, { title, description, image, path }) {
-  const css = CSS[kind].map((n) => `    <link rel="stylesheet" href="/css/${n}.css">`).join("\n");
+const AJUSTES = { index: "ajustes-home", about: "ajustes-about", projects: "ajustes-projects", contact: "ajustes-contact" };
+
+function head(kind, { title, description, image, path, extraCss }) {
+  const extra = extraCss || AJUSTES[kind];
+  const css = [...CSS[kind], ...(extra && existsSync(join(ROOT, "public", "css", extra + ".css")) ? [extra] : [])].map((n) => `    <link rel="stylesheet" href="/css/${n}.css">`).join("\n");
   return `    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>${esc(title)}</title>
@@ -524,10 +527,10 @@ cpSync(join(ROOT, "public"), DIST, { recursive: true });
 await optimizeImages();
 optimizeCss();
 
-write("index.html", render("index", { title: "Raphy Studios - Home", description: SITE.description, image: SITE.image, path: "/" }, { homeProjects: homeProjects() }));
-write("about/index.html", render("about", { title: "About - Raphy Studios", description: SITE.description, image: SITE.image, path: "/about" }));
-write("projects/index.html", render("projects", { title: "Raphy Studios - Projects", description: "Selected animation projects by Raphy Studios: cinematics, short films, game trailers and more.", image: SITE.image, path: "/projects" }, { gridProjects: gridProjects(), projectCount: pad(projects.length), originalsCount: pad(projects.filter((p) => p.category === "originals").length), commercialCount: pad(projects.filter((p) => (p.category || "commercial") !== "originals").length) }));
-write("contact/index.html", render("contact", { title: "Contact - Raphy Studios", description: "Get in touch with Raphy Studios — general enquiries, commercial proposals and joining the team.", image: SITE.image, path: "/contact" }));
+write("index.html", render("index", { title: "Raphy Studios", description: SITE.description, image: SITE.image, path: "/" }, { homeProjects: homeProjects() }));
+write("about/index.html", render("about", { title: "About | Raphy Studios", description: SITE.description, image: SITE.image, path: "/about" }));
+write("projects/index.html", render("projects", { title: "Projects | Raphy Studios", description: "Selected animation projects by Raphy Studios: cinematics, short films, game trailers and more.", image: SITE.image, path: "/projects" }, { gridProjects: gridProjects(), projectCount: pad(projects.length), originalsCount: pad(projects.filter((p) => p.category === "originals").length), commercialCount: pad(projects.filter((p) => (p.category || "commercial") !== "originals").length) }));
+write("contact/index.html", render("contact", { title: "Contact | Raphy Studios", description: "Get in touch with Raphy Studios — general enquiries, commercial proposals and joining the team.", image: SITE.image, path: "/contact" }));
 
 const legacy = {};
 for (const p of projects.filter(hasPage)) {
@@ -536,7 +539,8 @@ for (const p of projects.filter(hasPage)) {
   write(
     `projects/${p.slug}/index.html`,
     render("project", {
-      title: `${name} - Raphy Studios`,
+      title: `${p.shortTitle || name.split(" - ")[0]} | Raphy Studios`,
+      extraCss: `ajustes-${p.slug}`,
       description: p.seoDescription || stripTags(p.page?.description?.text || "") || SITE.description,
       image: p.grid?.cover || SITE.image,
       path: `/projects/${p.slug}`,

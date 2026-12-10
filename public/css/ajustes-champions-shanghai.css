@@ -1,0 +1,38 @@
+/* Ajustes feitos no canvas (dez/2026), carregados depois do CSS da página */
+@media (min-width:1336px) and (max-width:1899px) {
+    .item-menu { font-size: 6vw; line-height: .83em; }
+}
+@media (max-width:767px) {
+    .contact { height: auto !important; min-height: calc(40 * var(--vh1, 1vh)); padding-bottom: calc(15px + 9vw) !important; }
+}
+@media (max-width:400px) { #contact-text { font-size: 22vw; } }
+@media (min-width:1921px) { #contact-text { font-size: 14vw; } }
+.item-menu.active, .item-menu:hover { color: #555555 !important; }
+.project-slider-container { height: auto !important; }
+.project-slide { --r: 1582 / 800; --rn: 1.9775; flex: 0 0 min(85%, calc(50 * var(--vh1, 1vh) * var(--rn))); }
+.project-slide img { height: auto; aspect-ratio: var(--r); }
+[data-slider="slide-backgrounds"] .project-slide { --r: 1582 / 800; --rn: 1.9775; }
+@media (min-width:1366px) { .project-slide { flex-basis: min(85%, calc(70 * var(--vh1, 1vh) * var(--rn))); } }
+#concept-img-1 { height: auto !important; aspect-ratio: 811 / 589; }
+#concept-img-2 { height: auto !important; aspect-ratio: 1109 / 618; }
+@media (min-width:1366px) { #concept-img-2 { align-self: start; } }
+.project-image-fullscream { height: auto !important; min-height: 0 !important; aspect-ratio: 1920 / 1080; }
+@media (max-width:1023px) { .process-img { height: auto; aspect-ratio: 1920 / 1082; width: 100%; } }
+@media (min-width:1366px) {
+    .project-animation2d-images { align-items: flex-start; }
+    #project-animation2d-image_1 { height: auto !important; flex: 138 1 0; aspect-ratio: 1265 / 640; }
+    #project-animation2d-image_2 { height: auto !important; flex: 79 1 0; aspect-ratio: 640 / 324; }
+}
+@media (min-width:1366px) and (max-width:1599px) { .concept-left { font-size: 18px; } }
+@media (min-width:1921px) {
+    .concept-left { font-size: calc(22 / 1920 * 100vw); }
+    .project-slider-texts_description, .project-animation2d-texts { font-size: calc(27 / 1920 * 100vw); }
+}
+@media (min-width:1920px) { .credit-name { font-size: calc(46 / 1920 * 100vw) !important; } .credit-role { font-size: calc(19 / 1920 * 100vw) !important; } }
+@media (min-width:1921px) { #contact-text { font-size: calc(180 / 1920 * 100vw); } .contact { height: auto !important; max-height: none; padding-bottom: calc(40px + 2vw); } }
+@media (min-width:1920px) { #participants-name { row-gap: calc(24 / 1920 * 100vw); } }
+.credits-container { box-sizing: border-box; padding-left: 20px; padding-right: 20px; padding-top: 20px; }
+#participants-name { max-width: 95% !important; }
+@media (min-width:1920px) { .credits-container { padding-left: calc(30 / 1920 * 100vw); padding-right: calc(30 / 1920 * 100vw); padding-top: calc(30 / 1920 * 100vw); } }
+@media (min-width:1921px) { .item-menu { font-size: calc(130 / 1920 * 100vw); line-height: .83em; } .number-menu { font-size: calc(40 / 1920 * 100vw); } }
+@media (min-width:1921px) { #type { font-size: calc(16 / 1920 * 100vw); line-height: 1.5em; } #contact-email { font-size: calc(36 / 1920 * 100vw); line-height: 1.15em; } }

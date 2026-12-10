@@ -131,6 +131,10 @@ function setupProcess(section) {
     section.style.height =
         `${INTRO_VH + steps.length * 60 + OUTRO_VH}vh`;
 
+    // o build coloca srcset nas imagens; aqui a imagem troca pelo src, então o srcset precisa sair
+    imgEl.removeAttribute("srcset");
+    imgEl.removeAttribute("sizes");
+
     imgEl.src = steps[0].image || "";
     imgEl.alt = steps[0].title || "";
 

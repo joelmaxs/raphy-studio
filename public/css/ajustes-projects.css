@@ -1,0 +1,23 @@
+/* Ajustes feitos no canvas (dez/2026), carregados depois do CSS da página */
+.pf-i:hover,.pf-i.is-on {color:#6E6E6E}
+@media (min-width:1336px) and (max-width:1899px) {
+    .item-menu { font-size: 6vw; line-height: .83em; }
+}
+@media (max-width:767px) {
+    .contact { height: auto !important; min-height: calc(40 * var(--vh1, 1vh)); padding-bottom: calc(15px + 9vw) !important; }
+}
+@media (max-width:400px) { #contact-text { font-size: 22vw; } }
+@media (min-width:1921px) { #contact-text { font-size: calc(180 / 1920 * 100vw); } .contact { height: auto !important; max-height: none; padding-bottom: calc(40px + 2vw); } }
+.item-menu.active, .item-menu:hover { color: #555555 !important; }
+@media (max-width:767px) {
+    .projects-container { align-items: center; }
+    .projects-container-texts.pf { width: 100%; }
+    .pf-i { width: max-content; }
+}
+#clients-name { font-weight: 600; font-size: 25px; line-height: 133.4%; text-align: left; }
+@media (min-width:768px) { #clients-name { font-size: 45px; line-height: 115%; max-width: 90%; } .clients-container { gap: 5px; } }
+@media (min-width:1024px) { #clients-name { font-size: 42px; line-height: 115%; } }
+@media (min-width:1920px) { #clients-name { font-size: calc(56 / 1920 * 100vw); } }
+#footer-container { margin-top: -10px; }
+@media (min-width:1921px) { .item-menu { font-size: calc(130 / 1920 * 100vw); line-height: .83em; } .number-menu { font-size: calc(40 / 1920 * 100vw); } }
+@media (min-width:1921px) { #type { font-size: calc(16 / 1920 * 100vw); line-height: 1.5em; } #contact-email { font-size: calc(36 / 1920 * 100vw); line-height: 1.15em; } }

@@ -140,7 +140,7 @@
     text-transform: uppercase;
     color: var(--black2);
     text-decoration: none;
-    transition: all 0.1s cubic-bezier(1, -0.01, .02, .99);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 0.1s; transition-timing-function: cubic-bezier(1, -0.01, .02, .99);
 }
 
 .item-menu.active {
@@ -184,7 +184,7 @@
     font-size: clamp(1.25rem, 2.5vw, 2rem);
     line-height: 28px;
     color: var(--black);
-    transition: all 0.2s cubic-bezier(1, -0.01, .02, .99);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 0.2s; transition-timing-function: cubic-bezier(1, -0.01, .02, .99);
 }
 
 #contact-email:hover {

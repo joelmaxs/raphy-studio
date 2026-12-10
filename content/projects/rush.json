@@ -105,7 +105,7 @@
         },
         {
           "type": "fullImage",
-          "image": "/assets/images/images-rush/img-full2.webp"
+          "image": "/assets/images/images-rush/gallery/img8.webp"
         },
         {
           "type": "credits",
@@ -173,5 +173,6 @@
       ]
     }
   ],
-  "legacyId": "rush"
+  "legacyId": "rush",
+  "shortTitle": "Rush"
 }

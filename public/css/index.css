@@ -113,7 +113,7 @@
     transform: rotate(-7.29deg);
     float: right;
     transform-origin: top right;
-    transition: all 0.6s cubic-bezier(.77, .02, 0, .97);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 0.6s; transition-timing-function: cubic-bezier(.77, .02, 0, .97);
 }
 
 .about-us:hover {
@@ -167,7 +167,7 @@
     color: var(--black);
     text-decoration: none;
     text-wrap: nowrap;
-    transition: all 300ms cubic-bezier(.96, 0, .16, 1);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 300ms; transition-timing-function: cubic-bezier(.96, 0, .16, 1);
 }
 
 .about-btn:hover {
@@ -507,7 +507,7 @@
     width: 97%;
     height: 70vh;
     padding: 15px;
-    transition: all 0.4s cubic-bezier(.77, .02, 0, .97);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 0.4s; transition-timing-function: cubic-bezier(.77, .02, 0, .97);
 }
 
 .container-clients:hover {
@@ -651,7 +651,7 @@
     background: var(--gray1);
     transform-origin: top left;
     transform: rotate(5deg);
-    transition: all 0.4s cubic-bezier(.77, .02, 0, .97);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 0.4s; transition-timing-function: cubic-bezier(.77, .02, 0, .97);
 }
 
 .contact:hover {
@@ -707,34 +707,34 @@
 .reveal {
     opacity: 0;
     transform: translateY(40px);
-    transition: all 1s;
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 1s;
     transition-delay: 0.7s;
 }
 
 .show {
     opacity: 1;
     transform: translateY(0px);
-    transition: all 1s;
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 1s;
 }
 
 .reveal02 {
     transform: rotate(-8deg);
-    transition: all 10s cubic-bezier(.06, .34, .11, .95);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 10s; transition-timing-function: cubic-bezier(.06, .34, .11, .95);
 }
 
 .show02 {
     transform: rotate(-2deg);
-    transition: all 1s cubic-bezier(.06, .34, .11, .95);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 1s; transition-timing-function: cubic-bezier(.06, .34, .11, .95);
 }
 
 .reveal03 {
     transform: rotate(8deg);
-    transition: all 10s cubic-bezier(.06, .34, .11, .95);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 10s; transition-timing-function: cubic-bezier(.06, .34, .11, .95);
 }
 
 .show03 {
     transform: rotate(2deg);
-    transition: all 1s cubic-bezier(.06, .34, .11, .95);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 1s; transition-timing-function: cubic-bezier(.06, .34, .11, .95);
 }
 /* clientes (home): no máximo 90% da largura, alinhado à esquerda, com a / sempre no fim da linha */
 .clients-name {

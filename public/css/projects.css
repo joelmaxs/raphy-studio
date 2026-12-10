@@ -142,7 +142,7 @@
         opacity: 0;
         padding: 0;
         transform: translateY(20px);
-        transition: all 0.6s cubic-bezier(.77, .06, 0, .97);
+        transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 0.6s; transition-timing-function: cubic-bezier(.77, .06, 0, .97);
     }
 
     .project:hover .project-info {
@@ -209,7 +209,7 @@
     gap: 10px;
     transform-origin: top right;
     transform: rotate(-3deg);
-    transition: all 0.4s cubic-bezier(.77, .02, 0, .97);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 0.4s; transition-timing-function: cubic-bezier(.77, .02, 0, .97);
 }
 
 .clients-container:hover {
@@ -264,7 +264,7 @@
     background: var(--gray1);
     transform-origin: top left;
     transform: rotate(3deg);
-    transition: all 0.4s cubic-bezier(.77, .02, 0, .97);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 0.4s; transition-timing-function: cubic-bezier(.77, .02, 0, .97);
 }
 
 .contact:hover {
@@ -322,34 +322,34 @@
 .reveal {
     opacity: 0;
     transform: translateY(40px);
-    transition: all 1s;
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 1s;
     transition-delay: 0.7s;
 }
 
 .show {
     opacity: 1;
     transform: translateY(0px);
-    transition: all 1s;
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 1s;
 }
 
 .reveal02 {
     transform: rotate(-8deg);
-    transition: all 10s cubic-bezier(.06, .34, .11, .95);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 10s; transition-timing-function: cubic-bezier(.06, .34, .11, .95);
 }
 
 .show02 {
     transform: rotate(-2deg);
-    transition: all 1s cubic-bezier(.06, .34, .11, .95);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 1s; transition-timing-function: cubic-bezier(.06, .34, .11, .95);
 }
 
 .reveal03 {
     transform: rotate(8deg);
-    transition: all 10s cubic-bezier(.06, .34, .11, .95);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 10s; transition-timing-function: cubic-bezier(.06, .34, .11, .95);
 }
 
 .show03 {
     transform: rotate(2deg);
-    transition: all 1s cubic-bezier(.06, .34, .11, .95);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 1s; transition-timing-function: cubic-bezier(.06, .34, .11, .95);
 }
 /* filtro de projetos (All / Originals / Commercial) */
 .projects-container{justify-content:flex-start}

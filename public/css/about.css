@@ -69,7 +69,7 @@
 
 #number-img {
     font-size: 30px;
-    transition: all 3s;
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 3s;
 }
 
 @media (min-width:768px) {
@@ -199,7 +199,7 @@
     color: var(--black);
     text-decoration: none;
     text-wrap: nowrap;
-    transition: all 300ms cubic-bezier(.96, 0, .16, 1);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 300ms; transition-timing-function: cubic-bezier(.96, 0, .16, 1);
 }
 
 .about-btn:hover {
@@ -389,7 +389,7 @@
     color: var(--white);
     border-radius: 138px;
     padding: 6px 25px;
-    transition: all 200ms cubic-bezier(.96, 0, .16, 1);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 200ms; transition-timing-function: cubic-bezier(.96, 0, .16, 1);
     cursor: default;
 }
 
@@ -508,7 +508,7 @@
     gap: 10px;
     transform-origin: top right;
     transform: rotate(-3deg);
-    transition: all 0.4s cubic-bezier(.77, .02, 0, .97);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 0.4s; transition-timing-function: cubic-bezier(.77, .02, 0, .97);
 }
 
 .clients-container:hover {
@@ -562,7 +562,7 @@
     background: var(--gray1);
     transform-origin: top left;
     transform: rotate(3deg);
-    transition: all 0.4s cubic-bezier(.77, .02, 0, .97);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 0.4s; transition-timing-function: cubic-bezier(.77, .02, 0, .97);
 }
 
 .contact:hover {
@@ -620,34 +620,34 @@
 .reveal {
     opacity: 0;
     transform: translateY(40px);
-    transition: all 1s;
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 1s;
     transition-delay: 0.7s;
 }
 
 .show {
     opacity: 1;
     transform: translateY(0px);
-    transition: all 1s;
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 1s;
 }
 
 .reveal02 {
     transform: rotate(-8deg);
-    transition: all 10s cubic-bezier(.06, .34, .11, .95);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 10s; transition-timing-function: cubic-bezier(.06, .34, .11, .95);
 }
 
 .show02 {
     transform: rotate(-2deg);
-    transition: all 1s cubic-bezier(.06, .34, .11, .95);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 1s; transition-timing-function: cubic-bezier(.06, .34, .11, .95);
 }
 
 .reveal03 {
     transform: rotate(8deg);
-    transition: all 10s cubic-bezier(.06, .34, .11, .95);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 10s; transition-timing-function: cubic-bezier(.06, .34, .11, .95);
 }
 
 .show03 {
     transform: rotate(2deg);
-    transition: all 1s cubic-bezier(.06, .34, .11, .95);
+    transition-property: transform, opacity, rotate, padding, color, background-color, border-color; transition-duration: 1s; transition-timing-function: cubic-bezier(.06, .34, .11, .95);
 }
 /* clientes: altura pelo conteúdo, com espaço fixo antes do "Let's talk" (que sobe 300px por cima) */
 .clients-container {
