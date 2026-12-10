@@ -1,0 +1,13 @@
+# Hostinger (Apache) — mesmas regras do _redirects e _headers
+Options -Indexes
+DirectoryIndex index.html
+RewriteEngine On
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteRule ^pages/(about|projects|contact)(\.html)?$ /$1 [R=301,L]
+ErrorDocument 404 /index.html
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(webp|jpg|jpeg|png|svg|mp4|webm|woff2?|ttf|otf|ico|css|js)$">
+    Header set Cache-Control "public, max-age=604800, stale-while-revalidate=86400"
+  </FilesMatch>
+</IfModule>
