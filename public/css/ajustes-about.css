@@ -33,7 +33,7 @@
     .tags-header { align-items: flex-start; gap: 40px; }
     #section-header-tags { line-height: 1; }
     .tags-container { gap: calc(14 / 1920 * 100vw); }
-    .tag { font-size: calc(20 / 1920 * 100vw); padding: .5em 1.15em; border-width: 2px; }
+    .tag { font-size: calc(24 / 1920 * 100vw); padding: .5em 1.15em; border-width: 2px; }
     #showreeal { font-size: 8vw; margin-bottom: -.25em; }
     #number-showreeal { font-size: calc(56 / 1920 * 100vw); }
 }
@@ -46,7 +46,11 @@
 #clients-name { font-weight: 600; font-size: 25px; line-height: 133.4%; text-align: left; }
 @media (min-width:768px) { #clients-name { font-size: 45px; line-height: 115%; max-width: 90%; } .clients-container { gap: 5px; } }
 @media (min-width:1024px) { #clients-name { font-size: 42px; line-height: 115%; } }
-@media (min-width:1920px) { #clients-name { font-size: calc(50 / 1920 * 100vw); } }
+@media (min-width:1920px) { #clients-name { font-size: calc(56 / 1920 * 100vw); } }
 #footer-container { margin-top: -10px; }
-@media (min-width:1921px) { .item-menu { font-size: min(calc(130 / 1920 * 100vw), calc(120 / 1080 * 100vh)); line-height: .83em; } .number-menu { font-size: min(calc(40 / 1920 * 100vw), calc(38 / 1080 * 100vh)); } }
-@media (min-width:1921px) { #type { font-size: min(calc(16 / 1920 * 100vw), calc(14 / 1080 * 100vh)); line-height: 1.5em; } #contact-email { font-size: min(calc(36 / 1920 * 100vw), calc(32 / 1080 * 100vh)); line-height: 1.15em; } }
+@media (min-width:1921px) { .item-menu { font-size: calc(130 / 1920 * 100vw); line-height: .83em; } .number-menu { font-size: calc(40 / 1920 * 100vw); } }
+@media (min-width:1921px) { #type { font-size: calc(16 / 1920 * 100vw); line-height: 1.5em; } #contact-email { font-size: calc(36 / 1920 * 100vw); line-height: 1.15em; } }
+/* telas largas e baixas (ex.: 2560x1080): menu cabe na altura */
+@media (min-width:1921px) and (max-height:1200px) { .item-menu { font-size: calc(120 / 1080 * 100vh); } .number-menu { font-size: calc(38 / 1080 * 100vh); } #type { font-size: calc(14 / 1080 * 100vh); } #contact-email { font-size: calc(32 / 1080 * 100vh); } }
+/* telas largas e baixas (ex.: 2560x1080) */
+@media (min-width:1921px) and (max-height:1200px) { .tag { font-size: calc(20 / 1920 * 100vw); } #clients-name { font-size: calc(48 / 1080 * 100vh); } }
