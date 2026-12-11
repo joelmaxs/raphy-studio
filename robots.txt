@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raphystudio.com/sitemap.xml
