@@ -45,7 +45,7 @@
     .projects > .project:nth-child(even) .project-title-num { margin: 0 !important; }
 }
 @media (min-width:1920px) {
-    .clients-name { font-size: calc(56 / 1920 * 100vw); }
+    .clients-name { font-size: calc(50 / 1920 * 100vw); }
 }
 .about-us { height: auto; min-height: calc(75 * var(--vh1, 1vh)); }
 @media (min-width:1366px) {
@@ -64,7 +64,15 @@
     .contact { height: auto !important; min-height: calc(40 * var(--vh1, 1vh)); padding-bottom: calc(15px + 9vw) !important; }
 }
 @media (max-width:400px) { #contact-text { font-size: 22vw; } }
-@media (min-width:1921px) { #contact-text { font-size: 14vw; } }
+
 .item-menu.active, .item-menu:hover { color: #555555 !important; }
-@media (min-width:1921px) { .item-menu { font-size: calc(130 / 1920 * 100vw); line-height: .83em; } .number-menu { font-size: calc(40 / 1920 * 100vw); } }
-@media (min-width:1921px) { #type { font-size: calc(16 / 1920 * 100vw); line-height: 1.5em; } #contact-email { font-size: calc(36 / 1920 * 100vw); line-height: 1.15em; } }
+@media (min-width:1921px) { .item-menu { font-size: min(calc(130 / 1920 * 100vw), calc(120 / 1080 * 100vh)); line-height: .83em; } .number-menu { font-size: min(calc(40 / 1920 * 100vw), calc(38 / 1080 * 100vh)); } }
+@media (min-width:1921px) { #type { font-size: min(calc(16 / 1920 * 100vw), calc(14 / 1080 * 100vh)); line-height: 1.5em; } #contact-email { font-size: min(calc(36 / 1920 * 100vw), calc(32 / 1080 * 100vh)); line-height: 1.15em; } }
+/* clientes (home, telas grandes): caixa proporcional à largura e SHOW REEL sem sobra embaixo */
+@media (min-width:1921px) {
+    .container-clients { height: calc(756 / 1920 * 100vw); }
+    #showreeal { margin-bottom: calc(-45 / 1920 * 100vw); }
+    #showreeal-num { font-size: calc(50 / 1920 * 100vw); }
+}
+/* let's talk (home) acima de 1920: mesmo tamanho do About */
+@media (min-width:1921px) { #contact-text { font-size: calc(180 / 1920 * 100vw); } .contact { height: auto !important; max-height: none; padding-bottom: calc(40px + 2vw); } }

@@ -35,5 +35,5 @@
 .credits-container { box-sizing: border-box; padding-left: 20px; padding-right: 20px; padding-top: 20px; }
 #participants-name { max-width: 95% !important; }
 @media (min-width:1920px) { .credits-container { padding-left: calc(30 / 1920 * 100vw); padding-right: calc(30 / 1920 * 100vw); padding-top: calc(30 / 1920 * 100vw); } }
-@media (min-width:1921px) { .item-menu { font-size: calc(130 / 1920 * 100vw); line-height: .83em; } .number-menu { font-size: calc(40 / 1920 * 100vw); } }
-@media (min-width:1921px) { #type { font-size: calc(16 / 1920 * 100vw); line-height: 1.5em; } #contact-email { font-size: calc(36 / 1920 * 100vw); line-height: 1.15em; } }
+@media (min-width:1921px) { .item-menu { font-size: min(calc(130 / 1920 * 100vw), calc(120 / 1080 * 100vh)); line-height: .83em; } .number-menu { font-size: min(calc(40 / 1920 * 100vw), calc(38 / 1080 * 100vh)); } }
+@media (min-width:1921px) { #type { font-size: min(calc(16 / 1920 * 100vw), calc(14 / 1080 * 100vh)); line-height: 1.5em; } #contact-email { font-size: min(calc(36 / 1920 * 100vw), calc(32 / 1080 * 100vh)); line-height: 1.15em; } }
