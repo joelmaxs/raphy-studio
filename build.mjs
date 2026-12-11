@@ -148,18 +148,18 @@ function homeProjects() {
       return `
                 <a href="${esc(projectHref(p))}" target="_blank" class="project">
                     <div class="project-texts">
-                        <div class="project-title reveal">
+                        <div class="project-title pj-in">
                             ${nl2br(h.title || p.title)}
                             <span class="project-title-num">${pad(i + 1)}</span>
                         </div>
 
-                        <div class="project-desc reveal">
+                        <div class="project-desc pj-in">
                             <b>${h.lead || ""}</b>
 ${paras}
                         </div>
                     </div>
 
-                    <div class="project-img reveal">
+                    <div class="project-img pj-in">
                         <img src="${esc(h.cover || p.grid?.cover || "")}" alt="${esc(stripTags(p.title))}" style="object-position: ${esc(h.coverPosition || "center")};">
                     </div>
                 </a>`;

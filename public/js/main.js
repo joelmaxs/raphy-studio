@@ -376,3 +376,14 @@ function setupSliderBehavior(sliderSection) {
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(run);
     window.addEventListener("resize", run);
 })();
+
+// projetos da home: aparecem uma vez só ao entrar na tela (sem sumir/voltar)
+(function () {
+    const els = document.querySelectorAll(".pj-in");
+    if (!els.length) return;
+    if (!("IntersectionObserver" in window)) { els.forEach((e) => e.classList.add("is-in")); return; }
+    const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); } });
+    }, { rootMargin: "0px 0px -10% 0px", threshold: 0 });
+    els.forEach((e) => io.observe(e));
+})();
